@@ -10,11 +10,10 @@
 
 # 👤 ABOUT ME
 
-👋 Hello! I’m **@kingrey755**, but my real name is **Reyansh**. I am **13** Years old
+👋 Hello! I’m **@kingrey755**, but my real name is **Reyansh**. I am **14** Years old
 👀 I’m interested in **badminton, cricket, coding, and tech**
-🌱 Currently learning **AI, ML, and real-world Python systems**
-⚡ I build systems that incorporate AI and Neural Networks into their system!!! 
-📫 Reach me: **[reyanshsapra2012@gmail.com](mailto:reyanshsapra2012@gmail.com)**
+🌱 Currently learning **AI, ML, and NN**
+⚡ I make really cool NN and ML Models
 😄 Pronouns: he/him
 
 ---
