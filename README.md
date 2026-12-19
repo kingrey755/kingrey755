@@ -1,10 +1,7 @@
-👋 Hello! I’m **@kingrey755**, but my real name is **Reyansh**.
+### Hi there 👋
 
-👀 I’m interested in **badminton, cricket, coding, and tech**
-
-🌱 Currently learning **AI, ML, and NN**
-
-⚡ I make really cool NN and ML Models
-
-😄 Pronouns: he/him
-
+- 🔭 I’m currently working on developing my AI/ML/NN and Web Dev Skills!
+- 🌱 I’m currently learning AI/ML/NN
+- 💬 Ask me about anything AI!
+- 😄 Pronouns: he/him
+- ⚡ Fun fact: I started coding when I was 7
